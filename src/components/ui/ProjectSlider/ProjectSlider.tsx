@@ -1,0 +1,77 @@
+'use client';
+
+import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
+import styles from './ProjectSlider.module.css';
+
+const REAL_PROJECTS = [
+  { id: 1, title: '3e Oosterparkstraat 198', location: 'Amsterdam', type: 'Dakopbouw', extract: 'HSB-uitwerking voor een dakopbouwproject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 2, title: 'Agricolastraat 152', location: 'Wijk bij Duurstede', type: 'Schetsontwerp', extract: 'Schetsontwerp met varianten voor een verbouwing.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 3, title: 'Amstelstraat 35', location: 'Amsterdam', type: 'Horeca interieur', extract: 'Ontwerp- en uitwerkingstraject voor een horecaconcept.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 4, title: 'Bachlaan 45', location: 'Veenendaal', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 5, title: 'Bert Haanstrakade 428', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 6, title: 'Blauwpijpstraat 33', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 7, title: 'Brouwersgracht 847', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 8, title: 'Cuneralaan 34', location: 'Rhenen', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 9, title: 'Debussystraat 39', location: 'Amersfoort', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 10, title: 'Doornenburg 5', location: 'Veenendaal', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+];
+
+export const ProjectSlider = () => {
+  const [projects, setProjects] = useState(REAL_PROJECTS);
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    // Schud de projecten willekeurig door elkaar op de client (voorkomt hydration errors)
+    const shuffled = [...REAL_PROJECTS].sort(() => 0.5 - Math.random());
+    setProjects(shuffled);
+
+    // Laat de slider automatisch elke 5 seconden veranderen
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % REAL_PROJECTS.length);
+    }, 5000);
+    
+    return () => clearInterval(interval);
+  }, []);
+
+  const next = () => setCurrentIndex((prev) => (prev + 1) % projects.length);
+  const prev = () => setCurrentIndex((prev) => (prev - 1 + projects.length) % projects.length);
+
+  const currentProject = projects[currentIndex];
+
+  return (
+    <div className={styles.sliderContainer}>
+      <div className={styles.sliderVisual}>
+        {/* Placeholder for the project image generated with a gradient to look sleek */}
+        <div className={styles.imagePlaceholder}>
+          <div className={styles.glassOverlay}>
+             <span className={styles.typeTag}>{currentProject.type}</span>
+          </div>
+        </div>
+        
+        <div className={styles.controls}>
+          <button onClick={prev} className={styles.controlBtn}>←</button>
+          <button onClick={next} className={styles.controlBtn}>→</button>
+        </div>
+      </div>
+      
+      <div className={styles.sliderInfo}>
+        <div className={styles.stats}>
+          <span className={styles.statItem}>📍 {currentProject.location}</span>
+          
+          {currentProject.guidanceIncluded && currentProject.contractorInvolved ? (
+             <Link href="/pakket-2" className={styles.statItem} style={{ textDecoration: 'none' }}><span style={{marginRight: '0.4rem'}}>△</span> Totaalpakket</Link>
+          ) : currentProject.guidanceIncluded ? (
+             <Link href="/pakket-1" className={styles.statItem} style={{ textDecoration: 'none' }}><span style={{marginRight: '0.4rem'}}>📐</span> Startpakket</Link>
+          ) : currentProject.contractorInvolved ? (
+             <Link href="/pakket-2" className={styles.statItem} style={{ textDecoration: 'none' }}><span style={{marginRight: '0.4rem'}}>△</span> Totaalpakket</Link>
+          ) : null}
+        </div>
+        <h3 className={styles.projectTitle}>{currentProject.title}</h3>
+        <p className={styles.projectDesc}>
+          {currentProject.extract}
+        </p>
+      </div>
+    </div>
+  );
+};
