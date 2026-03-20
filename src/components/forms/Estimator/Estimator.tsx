@@ -19,6 +19,7 @@ export const Estimator = () => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   // ROI Calculator states
   const [postcode, setPostcode] = useState('');
@@ -114,10 +115,34 @@ export const Estimator = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setIsSubmitting(true);
     try {
       const price = calculatePriceRange();
       
-      // Als er geen Firebase API key is ingesteld in de .env file, simuleren we de verzending
+      const payload = {
+        Naam: name,
+        Email: email,
+        Type: projectType,
+        Oppervlakte: `${m2} m2`,
+        Afwerking: finish,
+        Locatie: city,
+        Prijsindicatie: `€${price.min} - €${price.max}`,
+        _subject: `Nieuwe Aanvraag: ${projectType} uit ${city} van ${name}`,
+        _template: 'table',
+        _captcha: 'false'
+      };
+
+      // Stuur direct een e-mail naar studiovangeene@gmail.com
+      await fetch('https://formsubmit.co/ajax/studiovangeene@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+      
+      // Optionele Firebase backup (indien ingesteld)
       if (process.env.NEXT_PUBLIC_FIREBASE_API_KEY) {
         await addDoc(collection(db, 'leads'), {
           projectType,
@@ -130,14 +155,13 @@ export const Estimator = () => {
           estimatedMax: price.max,
           submittedAt: new Date().toISOString()
         });
-      } else {
-        console.warn("Geen Firebase API key ingesteld. De inzending wordt tijdelijk lokaal gesimuleerd.");
-        await new Promise(resolve => setTimeout(resolve, 600)); // Simuleer network animatie
       }
     } catch (error) {
-      console.error("Fout bij opslaan lead: ", error);
+      console.error("Fout bij verzenden: ", error);
+    } finally {
+      setIsSubmitting(false);
+      setSubmitted(true);
     }
-    setSubmitted(true);
   };
 
   return (
@@ -311,7 +335,9 @@ export const Estimator = () => {
                 <label className={styles.label}>E-mailadres</label>
                 <input type="email" required value={email} onChange={e => setEmail(e.target.value)} className={styles.input} />
               </div>
-              <Button type="submit" variant="primary" className={styles.submitBtn}>Verstuur aanvraag & ontvang specificatie</Button>
+              <Button type="submit" variant="primary" className={styles.submitBtn} isLoading={isSubmitting}>
+                {isSubmitting ? 'Bezig met verzenden...' : 'Verstuur aanvraag & ontvang specificatie'}
+              </Button>
             </form>
           </div>
         )}
