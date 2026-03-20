@@ -14,7 +14,7 @@ export default function Home() {
             Specialist in dakopbouwen en aanbouwen door heel Nederland. Van schets tot oplevering, wij regelen alles.
           </p>
           <div className={`${styles.heroActions} animate-fade-in delay-200`}>
-            <Button href="/berekenen" variant="primary">Bereken uw Prijs</Button>
+            <Button href="/berekenen" variant="primary" className={styles.hideOnMobile}>Bereken uw Prijs</Button>
             <Button href="/projecten" variant="secondary">Bekijk onze Cases</Button>
             <a href="https://wa.me/31626130070" target="_blank" rel="noopener noreferrer" className={styles.whatsappBtn} aria-label="WhatsApp Ons">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">

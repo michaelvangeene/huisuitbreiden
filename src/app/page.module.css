@@ -25,6 +25,16 @@
   align-items: center;
 }
 
+.hideOnMobile {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .hideOnMobile {
+    display: inline-flex !important;
+  }
+}
+
 .whatsappBtn {
   display: flex;
   align-items: center;
