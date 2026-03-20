@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import styles from './Navbar.module.css';
-
+import { Button } from '../Button/Button';
 
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -31,17 +31,25 @@ export const Navbar = () => {
         </Link>
         
         <nav className={styles.desktopNav}>
+          <div className={styles.dropdown}>
+            <span className={`${styles.link} ${styles.dropdownTrigger}`}>Pakketten <span style={{fontSize: '0.8em'}}>▼</span></span>
+            <div className={styles.dropdownContent}>
+              <Link href="/pakket-1" className={styles.dropdownItem}>Concept en vergunning</Link>
+              <Link href="/pakket-2" className={styles.dropdownItem}>Ontwerp tot uitvoering</Link>
+            </div>
+          </div>
           <Link href="/projecten" className={styles.link}>Cases</Link>
         </nav>
         
         <div className={styles.actions}>
-          <div className={styles.dropdown}>
+          <div className={`${styles.dropdown} ${styles.showMobileOnly}`}>
             <span className={`${styles.link} ${styles.dropdownTrigger}`}>Pakketten <span style={{fontSize: '0.8em'}}>▼</span></span>
             <div className={`${styles.dropdownContent} ${styles.alignRight}`}>
               <Link href="/pakket-1" className={styles.dropdownItem}>Concept en vergunning</Link>
               <Link href="/pakket-2" className={styles.dropdownItem}>Ontwerp tot uitvoering</Link>
             </div>
           </div>
+          <Button href="/berekenen" variant="primary" className={`${styles.navBtn} ${styles.showDesktopOnly}`}>Prijs Berekenen</Button>
         </div>
       </div>
     </header>
