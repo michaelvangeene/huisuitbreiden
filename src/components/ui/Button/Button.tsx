@@ -5,10 +5,12 @@ import styles from './Button.module.css';
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'primary' | 'secondary' | 'outline';
   href?: string;
+  isLoading?: boolean;
+  as?: React.ElementType | string;
 }
 
 export const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonProps>(
-  ({ children, variant = 'primary', href, className = '', ...props }, ref) => {
+  ({ children, variant = 'primary', href, className = '', isLoading, as, ...props }, ref) => {
     const btnClass = `${styles.btn} ${styles[variant]} ${className}`.trim();
 
     if (href) {
