@@ -42,7 +42,8 @@ export const Navbar = () => {
         </nav>
         
         <div className={styles.actions}>
-          <Button href="/berekenen" variant="primary" className={styles.navBtn}>Prijs Berekenen</Button>
+          <Button href="/#pakketten" variant="primary" className={`${styles.navBtn} ${styles.showMobileOnly}`}>Pakketten</Button>
+          <Button href="/berekenen" variant="primary" className={`${styles.navBtn} ${styles.showDesktopOnly}`}>Prijs Berekenen</Button>
         </div>
       </div>
     </header>

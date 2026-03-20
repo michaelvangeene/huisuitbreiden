@@ -66,6 +66,22 @@
   align-items: center;
 }
 
+.showMobileOnly {
+  display: inline-flex !important;
+}
+.showDesktopOnly {
+  display: none !important;
+}
+
+@media (min-width: 900px) {
+  .showMobileOnly {
+    display: none !important;
+  }
+  .showDesktopOnly {
+    display: inline-flex !important;
+  }
+}
+
 .navBtn {
   padding: 0.5rem 1rem !important;
   font-size: 0.85rem !important;

@@ -34,7 +34,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={`section ${styles.servicesSection}`}>
+      <section id="pakketten" className={`section ${styles.servicesSection}`}>
         <div className="container">
           <div className={styles.sectionHeader}>
             <h2 className="title">Kies uw Pakket</h2>
