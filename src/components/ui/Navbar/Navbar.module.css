@@ -121,6 +121,11 @@
   margin-top: 1rem;
 }
 
+.alignRight {
+  left: auto;
+  right: 0;
+}
+
 .dropdownContent::before {
   content: '';
   position: absolute;
