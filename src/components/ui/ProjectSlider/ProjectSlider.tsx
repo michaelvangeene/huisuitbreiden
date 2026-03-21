@@ -76,9 +76,6 @@ export const ProjectSlider = () => {
           ) : null}
         </div>
         <h3 className={styles.projectTitle}>{currentProject.title}</h3>
-        <p className={styles.projectDesc}>
-          {currentProject.extract}
-        </p>
       </div>
     </div>
   );
