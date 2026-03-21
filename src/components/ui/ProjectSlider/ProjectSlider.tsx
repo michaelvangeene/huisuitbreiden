@@ -50,8 +50,16 @@ export const ProjectSlider = () => {
         </div>
         
         <div className={styles.controls}>
-          <button onClick={prev} className={styles.controlBtn}>←</button>
-          <button onClick={next} className={styles.controlBtn}>→</button>
+          <button onClick={prev} className={styles.controlBtn} aria-label="Vorige">
+            <svg viewBox="0 0 100 100" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="75,15 75,85 15,50" stroke="currentColor" strokeWidth="8" strokeLinejoin="round" />
+            </svg>
+          </button>
+          <button onClick={next} className={styles.controlBtn} aria-label="Volgende">
+            <svg viewBox="0 0 100 100" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="25,15 25,85 85,50" stroke="currentColor" strokeWidth="8" strokeLinejoin="round" />
+            </svg>
+          </button>
         </div>
       </div>
       
