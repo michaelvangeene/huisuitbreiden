@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/Button/Button';
 import { ProjectSlider } from '@/components/ui/ProjectSlider/ProjectSlider';
+import { PhotoMarqueeCTA } from '@/components/ui/PhotoMarqueeCTA/PhotoMarqueeCTA';
 
 export default function ProjectenPage() {
   return (
@@ -12,11 +13,7 @@ export default function ProjectenPage() {
       {/* Re-using the beautiful slider as the primary overview for now */}
       <ProjectSlider />
 
-      <div className="card" style={{ marginTop: '5rem', textAlign: 'center', border: '1px solid var(--accent-color)', background: 'rgba(26,115,232,0.02)' }}>
-        <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: 'var(--text-primary)' }}>Klaar voor meer ruimte in uw woning?</h2>
-        <p style={{ color: 'var(--text-secondary)', marginBottom: '2rem', fontSize: '1.1rem' }}>Laat ons in 5 simpele vragen berekenen wat de mogelijkheden en kosten zijn.</p>
-        <Button href="/berekenen" variant="primary">Start Prijsindicatie</Button>
-      </div>
+      <PhotoMarqueeCTA />
     </div>
   );
 }

@@ -1,0 +1,102 @@
+.ctaWrapper {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  margin-top: 5rem;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+
+.marqueeContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.marqueeTrack {
+  display: flex;
+  gap: 1rem;
+  padding: 0 0.5rem;
+  /* Animatie snelheid; hoe hoger het aantal seconden, hoe trager. */
+  animation: scroll 40s linear infinite;
+}
+
+.marqueeTrack:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Omdat we de array hebben gedriedubbeld, schuiven we er eenderde uit voor een perfecte reset loop */
+    transform: translateX(calc(-33.333333%));
+  }
+}
+
+.marqueeItem {
+  height: 400px;
+  width: 320px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--elevation-2);
+}
+
+.marqueeItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.marqueeItem:hover img {
+  transform: scale(1.05);
+}
+
+.ctaOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Een donker vignet frame zodat de middelste tekstbox altijd prachtig contrasteert met de langsrijdende foto's */
+  background: radial-gradient(circle at center, rgba(18,18,18,0.6) 0%, rgba(18,18,18,0.95) 100%);
+  pointer-events: none;
+}
+
+.ctaContent {
+  text-align: center;
+  max-width: 600px;
+  padding: 3rem 2rem;
+  background: var(--bg-glass);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--glass-border);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  pointer-events: auto;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: #e0e0e0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
