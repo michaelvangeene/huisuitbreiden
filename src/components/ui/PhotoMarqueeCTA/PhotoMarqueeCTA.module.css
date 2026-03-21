@@ -37,8 +37,8 @@
 }
 
 .marqueeItem {
-  height: 400px;
-  width: 320px;
+  height: 280px;
+  aspect-ratio: 16/9;
   flex-shrink: 0;
   border-radius: var(--radius-md);
   overflow: hidden;
