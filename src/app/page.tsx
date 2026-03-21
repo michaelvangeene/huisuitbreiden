@@ -27,7 +27,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={`section ${styles.projectsSection}`}>
+      <section className={styles.projectsSection}>
         <div className="container">
           <ProjectSlider />
           <div className={styles.centerAction}>

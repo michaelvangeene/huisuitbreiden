@@ -1,11 +1,11 @@
 /* Hero Section */
 .hero {
-  padding-top: calc(80px + 4rem);
-  padding-bottom: 3rem;
+  padding-top: calc(80px + 2rem);
+  padding-bottom: 2rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 60vh;
+  min-height: 55vh;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -294,6 +294,7 @@
 /* Projects Section */
 .projectsSection {
   background-color: var(--bg-primary);
+  padding: 1rem 0 4rem 0;
 }
 
 .centerAction {
