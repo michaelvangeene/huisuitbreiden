@@ -36,20 +36,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={styles.trustSection}>
-        <div className={`container ${styles.trustGrid}`}>
-          <TrustBadge icon="🏗️" title="500+ Projecten" description="Succesvol opgeleverd" />
-          <TrustBadge icon="⭐" title="9.4/10" description="Klantbeoordeling" />
-          <TrustBadge icon="⚡" title="Prefab Bouw" description="Binnen 5 dagen wind- en waterdicht" />
-          <TrustBadge icon="🛡️" title="10 Jaar Garantie" description="Op constructie en dakbedekking" />
-        </div>
-      </section>
-
       <section id="pakketten" className={`section ${styles.servicesSection}`}>
         <div className="container">
           <div className={styles.sectionHeader}>
             <h2 className="title">Kies uw Pakket</h2>
-            <p className="subtitle">Wij bieden twee overzichtelijke pakketten aan, afhankelijk van hoeveel u zelf wilt regelen.</p>
           </div>
           <div className={styles.servicesGrid}>
             <div className={`card ${styles.serviceCard}`}>
@@ -144,6 +134,15 @@ export default function Home() {
               <p>Binnen een week wordt de uitbreiding geplaatst. Daarna volgt de verdere afbouw naar wens.</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className={styles.trustSection}>
+        <div className={`container ${styles.trustGrid}`}>
+          <TrustBadge icon="🏗️" title="500+ Projecten" description="Succesvol opgeleverd" />
+          <TrustBadge icon="⭐" title="9.4/10" description="Klantbeoordeling" />
+          <TrustBadge icon="⚡" title="Prefab Bouw" description="Binnen 5 dagen wind- en waterdicht" />
+          <TrustBadge icon="🛡️" title="10 Jaar Garantie" description="Op constructie en dakbedekking" />
         </div>
       </section>
 
