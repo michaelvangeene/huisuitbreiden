@@ -42,7 +42,12 @@ export const ProjectSlider = () => {
   return (
     <div className={styles.sliderContainer}>
       <div className={styles.sliderVisual}>
-        {/* Placeholder for the project image generated with a gradient to look sleek */}
+        <iframe 
+          className={styles.mapIframe} 
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(currentProject.title + ', ' + currentProject.location)}&t=&z=14&ie=UTF8&iwloc=&output=embed`} 
+          title={`Locatiekaart ${currentProject.title}`}
+          loading="lazy"
+        />
         <div className={styles.imagePlaceholder}>
           <div className={styles.glassOverlay}>
              <span className={styles.typeTag}>{currentProject.year} Opgeleverd</span>
