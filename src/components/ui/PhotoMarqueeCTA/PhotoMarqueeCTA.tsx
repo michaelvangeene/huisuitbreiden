@@ -4,12 +4,12 @@ import styles from './PhotoMarqueeCTA.module.css';
 import { Button } from '@/components/ui/Button/Button';
 
 const DRIVE_IMAGES = [
-  "https://drive.google.com/thumbnail?id=1QZcxPLErDeZLkjEKPm-WXKQyd3RMTRpT&sz=w800",
-  "https://drive.google.com/thumbnail?id=1LsBQ5Cpl1mtgkgg9NuLoo1wzNafXtK9j&sz=w800",
-  "https://drive.google.com/thumbnail?id=1DcWAsRrpO0khlDki8yv1kd5QUFmYkI51&sz=w800",
-  "https://drive.google.com/thumbnail?id=14zdODKCRLbeeGHPDZCc_uXP7-EXzK86c&sz=w800",
-  "https://drive.google.com/thumbnail?id=19b5sv9pT0GGdhC0C45rszG11l2547vYS&sz=w800",
-  "https://drive.google.com/thumbnail?id=1xWY8zhkp2i__PHvIvdhrS2eH2vlK2aFZ&sz=w800"
+  "/marquee/1.png",
+  "/marquee/2.png",
+  "/marquee/3.png",
+  "/marquee/4.png",
+  "/marquee/5.png",
+  "/marquee/6.png"
 ];
 
 export const PhotoMarqueeCTA = () => {
