@@ -1,0 +1,101 @@
+.container {
+  background-color: #27331a; /* Dark olive background */
+  color: white;
+  padding: 3rem 2rem;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  margin: 3rem 0;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 4rem;
+  }
+}
+
+.header {
+  margin-bottom: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.readMoreBtn {
+  background-color: #6f9c3d;
+  color: white;
+  border: none;
+  border-radius: var(--radius-full);
+  padding: 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.readMoreBtn:hover {
+  background-color: #5c8430;
+  transform: translateY(-2px);
+}
+
+.stepsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .row {
+    grid-template-columns: 1fr 2.5fr;
+    gap: 3rem;
+  }
+}
+
+.phaseTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.01em;
+}
+
+/* De lichte groene achtergrondbox */
+.pillBox {
+  background-color: rgba(111, 156, 61, 0.15);
+  border: 4px solid #6f9c3d;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 0 20px rgba(111, 156, 61, 0.3);
+}
+
+/* De witte vlakken erin */
+.pill {
+  background-color: white;
+  color: #6f9c3d;
+  font-weight: 500;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1; /* Laat ze de ruimte evenredig verdelen */
+  text-align: center;
+  font-size: 1.05rem;
+  min-width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.3;
+}
