@@ -1,11 +1,11 @@
 /* Hero Section */
 .hero {
-  padding-top: calc(80px + 6rem);
-  padding-bottom: 6rem;
+  padding-top: calc(80px + 4rem);
+  padding-bottom: 3rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 80vh;
+  min-height: 60vh;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -64,7 +64,7 @@
 /* Trust Bar */
 .trustSection {
   background-color: var(--bg-secondary);
-  padding: 4rem 0;
+  padding: 2rem 0;
   border-top: 1px solid var(--border-color);
   border-bottom: 1px solid var(--border-color);
 }
