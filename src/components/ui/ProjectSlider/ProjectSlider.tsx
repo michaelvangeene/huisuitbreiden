@@ -44,7 +44,7 @@ export const ProjectSlider = () => {
       <div className={styles.sliderVisual}>
         <iframe 
           className={styles.mapIframe} 
-          src={`https://maps.google.com/maps?q=${encodeURIComponent(currentProject.title + ', ' + currentProject.location)}&t=&z=14&ie=UTF8&iwloc=&output=embed`} 
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(currentProject.title + ', ' + currentProject.location)}&t=m&z=13&ie=UTF8&iwloc=&output=embed`} 
           title={`Locatiekaart ${currentProject.title}`}
           loading="lazy"
         />

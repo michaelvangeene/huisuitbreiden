@@ -29,10 +29,10 @@
 
 .mapIframe {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  top: -150px;
+  left: -400px;
+  width: calc(100% + 800px);
+  height: calc(100% + 300px);
   border: none;
   pointer-events: none;
   /* Premium Dark Mode Map Effect using CSS */
