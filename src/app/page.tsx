@@ -27,25 +27,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className={`section ${styles.projectsSection}`}>
+        <div className="container">
+          <ProjectSlider />
+          <div className={styles.centerAction}>
+            <Button href="/projecten" variant="outline">Bekijk alle projecten</Button>
+          </div>
+        </div>
+      </section>
+
       <section className={styles.trustSection}>
         <div className={`container ${styles.trustGrid}`}>
           <TrustBadge icon="🏗️" title="500+ Projecten" description="Succesvol opgeleverd" />
           <TrustBadge icon="⭐" title="9.4/10" description="Klantbeoordeling" />
           <TrustBadge icon="⚡" title="Prefab Bouw" description="Binnen 5 dagen wind- en waterdicht" />
           <TrustBadge icon="🛡️" title="10 Jaar Garantie" description="Op constructie en dakbedekking" />
-        </div>
-      </section>
-
-      <section className={`section ${styles.projectsSection}`}>
-        <div className="container">
-          <div className={styles.sectionHeader}>
-            <h2 className="title">Recente Projecten</h2>
-            <p className="subtitle">Bekijk wat we voor andere huiseigenaren in de Randstad hebben gerealiseerd.</p>
-          </div>
-          <ProjectSlider />
-          <div className={styles.centerAction}>
-            <Button href="/projecten" variant="outline">Bekijk alle projecten</Button>
-          </div>
         </div>
       </section>
 

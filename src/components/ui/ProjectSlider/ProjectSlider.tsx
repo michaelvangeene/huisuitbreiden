@@ -5,16 +5,16 @@ import Link from 'next/link';
 import styles from './ProjectSlider.module.css';
 
 const REAL_PROJECTS = [
-  { id: 1, title: '3e Oosterparkstraat 198', location: 'Amsterdam', type: 'Dakopbouw', extract: 'HSB-uitwerking voor een dakopbouwproject.', guidanceIncluded: true, contractorInvolved: true },
-  { id: 2, title: 'Agricolastraat 152', location: 'Wijk bij Duurstede', type: 'Schetsontwerp', extract: 'Schetsontwerp met varianten voor een verbouwing.', guidanceIncluded: true, contractorInvolved: false },
-  { id: 3, title: 'Amstelstraat 35', location: 'Amsterdam', type: 'Horeca interieur', extract: 'Ontwerp- en uitwerkingstraject voor een horecaconcept.', guidanceIncluded: true, contractorInvolved: true },
-  { id: 4, title: 'Bachlaan 45', location: 'Veenendaal', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
-  { id: 5, title: 'Bert Haanstrakade 428', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
-  { id: 6, title: 'Blauwpijpstraat 33', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
-  { id: 7, title: 'Brouwersgracht 847', location: 'Amsterdam', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
-  { id: 8, title: 'Cuneralaan 34', location: 'Rhenen', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
-  { id: 9, title: 'Debussystraat 39', location: 'Amersfoort', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
-  { id: 10, title: 'Doornenburg 5', location: 'Veenendaal', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 1, title: '3e Oosterparkstraat 198', location: 'Amsterdam', year: '2024', type: 'Dakopbouw', extract: 'HSB-uitwerking voor een dakopbouwproject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 2, title: 'Agricolastraat 152', location: 'Wijk bij Duurstede', year: '2023', type: 'Schetsontwerp', extract: 'Schetsontwerp met varianten voor een verbouwing.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 3, title: 'Amstelstraat 35', location: 'Amsterdam', year: '2024', type: 'Horeca interieur', extract: 'Ontwerp- en uitwerkingstraject voor een horecaconcept.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 4, title: 'Bachlaan 45', location: 'Veenendaal', year: '2023', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 5, title: 'Bert Haanstrakade 428', location: 'Amsterdam', year: '2024', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 6, title: 'Blauwpijpstraat 33', location: 'Amsterdam', year: '2023', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 7, title: 'Brouwersgracht 847', location: 'Amsterdam', year: '2024', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 8, title: 'Cuneralaan 34', location: 'Rhenen', year: '2023', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
+  { id: 9, title: 'Debussystraat 39', location: 'Amersfoort', year: '2024', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: false },
+  { id: 10, title: 'Doornenburg 5', location: 'Veenendaal', year: '2024', type: 'Omgevingsvergunning', extract: 'Ontwerp en uitwerking voor een vergunningstraject.', guidanceIncluded: true, contractorInvolved: true },
 ];
 
 export const ProjectSlider = () => {
@@ -45,7 +45,7 @@ export const ProjectSlider = () => {
         {/* Placeholder for the project image generated with a gradient to look sleek */}
         <div className={styles.imagePlaceholder}>
           <div className={styles.glassOverlay}>
-             <span className={styles.typeTag}>{currentProject.type}</span>
+             <span className={styles.typeTag}>{currentProject.year} Opgeleverd</span>
           </div>
         </div>
         
