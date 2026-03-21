@@ -35,7 +35,9 @@
   height: 100%;
   border: none;
   pointer-events: none;
-  filter: saturate(0.7) brightness(0.85); /* Maakt de kaart iets zachter zodat de tekst beter te lezen blijft */
+  /* Premium Dark Mode Map Effect using CSS */
+  filter: invert(95%) hue-rotate(180deg) saturate(0) contrast(1.1) brightness(0.9);
+  opacity: 0.6;
 }
 
 .imagePlaceholder {
