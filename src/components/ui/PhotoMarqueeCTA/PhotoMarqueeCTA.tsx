@@ -4,12 +4,12 @@ import styles from './PhotoMarqueeCTA.module.css';
 import { Button } from '@/components/ui/Button/Button';
 
 const DRIVE_IMAGES = [
-  "https://drive.google.com/uc?export=view&id=1QZcxPLErDeZLkjEKPm-WXKQyd3RMTRpT",
-  "https://drive.google.com/uc?export=view&id=1LsBQ5Cpl1mtgkgg9NuLoo1wzNafXtK9j",
-  "https://drive.google.com/uc?export=view&id=1DcWAsRrpO0khlDki8yv1kd5QUFmYkI51",
-  "https://drive.google.com/uc?export=view&id=14zdODKCRLbeeGHPDZCc_uXP7-EXzK86c",
-  "https://drive.google.com/uc?export=view&id=19b5sv9pT0GGdhC0C45rszG11l2547vYS",
-  "https://drive.google.com/uc?export=view&id=1xWY8zhkp2i__PHvIvdhrS2eH2vlK2aFZ"
+  "https://drive.google.com/thumbnail?id=1QZcxPLErDeZLkjEKPm-WXKQyd3RMTRpT&sz=w800",
+  "https://drive.google.com/thumbnail?id=1LsBQ5Cpl1mtgkgg9NuLoo1wzNafXtK9j&sz=w800",
+  "https://drive.google.com/thumbnail?id=1DcWAsRrpO0khlDki8yv1kd5QUFmYkI51&sz=w800",
+  "https://drive.google.com/thumbnail?id=14zdODKCRLbeeGHPDZCc_uXP7-EXzK86c&sz=w800",
+  "https://drive.google.com/thumbnail?id=19b5sv9pT0GGdhC0C45rszG11l2547vYS&sz=w800",
+  "https://drive.google.com/thumbnail?id=1xWY8zhkp2i__PHvIvdhrS2eH2vlK2aFZ&sz=w800"
 ];
 
 export const PhotoMarqueeCTA = () => {
