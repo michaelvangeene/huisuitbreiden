@@ -36,6 +36,19 @@ export default function Home() {
         </div>
       </section>
 
+      <section className={`section ${styles.projectsSection}`}>
+        <div className="container">
+          <div className={styles.sectionHeader}>
+            <h2 className="title">Recente Projecten</h2>
+            <p className="subtitle">Bekijk wat we voor andere huiseigenaren in de Randstad hebben gerealiseerd.</p>
+          </div>
+          <ProjectSlider />
+          <div className={styles.centerAction}>
+            <Button href="/projecten" variant="outline">Bekijk alle projecten</Button>
+          </div>
+        </div>
+      </section>
+
       <section id="pakketten" className={`section ${styles.servicesSection}`}>
         <div className="container">
           <div className={styles.sectionHeader}>
@@ -111,18 +124,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={`section ${styles.projectsSection}`}>
-        <div className="container">
-          <div className={styles.sectionHeader}>
-            <h2 className="title">Recente Projecten</h2>
-            <p className="subtitle">Bekijk wat we voor andere huiseigenaren in de Randstad hebben gerealiseerd.</p>
-          </div>
-          <ProjectSlider />
-          <div className={styles.centerAction}>
-            <Button href="/projecten" variant="outline">Bekijk alle projecten</Button>
-          </div>
-        </div>
-      </section>
+
 
       <section className={`section ${styles.processSection}`}>
         <div className="container">
