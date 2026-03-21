@@ -39,6 +39,7 @@ export const Navbar = () => {
             </div>
           </div>
           <Link href="/projecten" className={styles.link}>Cases</Link>
+          <Link href="/werkwijze" className={styles.link}>Werkwijze</Link>
         </nav>
         
         <div className={styles.actions}>
