@@ -2,12 +2,14 @@ import { Button } from '@/components/ui/Button/Button';
 import { Estimator } from '@/components/forms/Estimator/Estimator';
 import { TrustBadge } from '@/components/ui/TrustBadge/TrustBadge';
 import { ProjectSlider } from '@/components/ui/ProjectSlider/ProjectSlider';
+import { HeroVideo } from '@/components/ui/HeroVideo/HeroVideo';
 import styles from './page.module.css';
 
 export default function Home() {
   return (
     <main>
       <section className={styles.hero}>
+        <HeroVideo />
         <div className={`container ${styles.heroContent}`}>
           <h1 className="title animate-fade-in">Zorgeloos een groter thuis</h1>
           <p className="subtitle animate-fade-in delay-100">
