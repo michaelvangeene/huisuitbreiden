@@ -4,12 +4,16 @@ import styles from './ProcessSteps.module.css';
 export const ProcessSteps = () => {
   return (
     <div className={styles.container}>
-      <div className={styles.header}>
-        <h2 className={styles.title}>Alle stappen uitgelegd</h2>
-        <button className={styles.readMoreBtn}>Lees meer over deze stappen</button>
-      </div>
+      <video autoPlay loop muted playsInline className={styles.bgVideo}>
+        <source src="/process-bg.mp4" type="video/mp4" />
+      </video>
+      <div className={styles.content}>
+        <div className={styles.header}>
+          <h2 className={styles.title}>Alle stappen uitgelegd</h2>
+          <button className={styles.readMoreBtn}>Lees meer over deze stappen</button>
+        </div>
 
-      <div className={styles.stepsWrapper}>
+        <div className={styles.stepsWrapper}>
         {/* Rij 1 */}
         <div className={styles.row}>
           <div className={styles.phaseTitle}>Kennismaken & Spelregels</div>
@@ -45,6 +49,7 @@ export const ProcessSteps = () => {
             <div className={styles.pill} style={{ flex: '1 1 100%' }}>8. Oplevering</div>
           </div>
         </div>
+      </div>
       </div>
     </div>
   );
