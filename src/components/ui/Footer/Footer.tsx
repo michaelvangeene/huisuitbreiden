@@ -35,6 +35,11 @@ export const Footer = () => {
           <Link href="/over-ons" className={styles.link}>Over ons</Link>
           <Link href="/werkwijze" className={styles.link}>Werkwijze</Link>
           <Link href="/faq" className={styles.link}>Veelgestelde vragen</Link>
+          
+          <h4 className={styles.title} style={{ marginTop: '1.5rem' }}>Werkgebied</h4>
+          <Link href="/regio/amsterdam" className={styles.link}>Aanbouw Amsterdam</Link>
+          <Link href="/regio/amstelveen" className={styles.link}>Aanbouw Amstelveen</Link>
+          <Link href="/regio/utrecht" className={styles.link}>Aanbouw Utrecht</Link>
         </div>
         
         <div className={styles.column}>
