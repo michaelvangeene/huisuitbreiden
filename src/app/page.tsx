@@ -3,6 +3,7 @@ import { Estimator } from '@/components/forms/Estimator/Estimator';
 import { TrustBadge } from '@/components/ui/TrustBadge/TrustBadge';
 import { ProjectSlider } from '@/components/ui/ProjectSlider/ProjectSlider';
 import { HeroVideo } from '@/components/ui/HeroVideo/HeroVideo';
+import { GoogleReviews } from '@/components/ui/GoogleReviews/GoogleReviews';
 import styles from './page.module.css';
 
 export default function Home() {
@@ -145,6 +146,8 @@ export default function Home() {
           <TrustBadge icon="🛡️" title="10 Jaar Garantie" description="Op constructie en dakbedekking" />
         </div>
       </section>
+
+      <GoogleReviews />
 
       <div className={styles.stickyCtaMobile}>
         <Button href="/berekenen" variant="primary" className={styles.fullBtn}>Prijs Berekenen</Button>
